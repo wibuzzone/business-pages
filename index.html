@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Kami - Wibuzone</title>
+    <meta name="description" content="Kenali lebih dekat Wibuzone — penyedia jasa pembuatan website profesional, responsif, dan siap optimasi pencarian.">
+    <meta name="keywords" content="Wibuzone, tentang kami, profil pengembang web, jasa pembuatan situs Indonesia">
+    <meta name="author" content="Wibuzone">
+    <meta property="og:title" content="Profil Kami - Wibuzone">
+    <meta property="og:description" content="Tim yang berdedikasi menyajikan tampilan web rapi, cepat, dan mudah ditemukan.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#165DFF',
+                        dark: '#1D2129',
+                        light: '#F2F3F5'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+            .transition-custom { transition: all 0.3s ease; }
+            .scroll-smooth { scroll-behavior: smooth; }
+        }
+    </style>
+</head>
+<body class="font-sans scroll-smooth bg-gray-50 text-dark overflow-x-hidden">
+
+    <!-- Navigasi Sama Gaya -->
+    <nav class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-[clamp(1.2rem,3vw,1.5rem)] font-bold text-primary">Wibuzone</a>
+            <div class="hidden md:flex gap-8">
+                <a href="index.html" class="hover:text-primary transition-custom">Beranda</a>
+                <a href="profil.html" class="text-primary font-medium">Profil</a>
+                <a href="produk.html" class="hover:text-primary transition-custom">Produk</a>
+                <a href="paket.html" class="hover:text-primary transition-custom">Paket</a>
+                <a href="kontak.html" class="hover:text-primary transition-custom">Kontak</a>
+            </div>
+            <button class="md:hidden text-dark text-xl">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Bagian Utama Profil -->
+    <section class="pt-28 pb-20 bg-gradient-to-b from-blue-50 to-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center mb-12">
+                <h1 class="text-[clamp(2rem,4vw,3rem)] font-extrabold text-dark text-shadow">Tentang Wibuzone</h1>
+                <p class="mt-4 text-gray-700 text-lg">Solusi pembuatan situs halaman satu tampilan yang rapi, cepat, dan siap ditemukan pelangganmu.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10 items-center mb-20">
+                <div class="md:col-span-1">
+                    <div class="rounded-2xl shadow-xl overflow-hidden border-8 border-white">
+                        <img src="https://picsum.photos/id/1012/500/600" alt="Profil Wibuzone" class="w-full h-auto">
+                    </div>
+                </div>
+                <div class="md:col-span-2">
+                    <h2 class="text-2xl font-bold mb-4">Siapa Kami?</h2>
+                    <p class="text-gray-700 mb-4 leading-relaxed">
+                        Wibuzone bergerak di bidang pengembangan situs web yang disesuaikan dengan kebutuhan usaha kecil hingga menengah di Indonesia. Kami mengutamakan hasil yang tampak profesional, mudah dilihat di semua jenis gawai, serta siap dioptimalkan agar lebih mudah ditemukan di mesin pencari.
+                    </p>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        Mulai dari tampilan halaman sederhana hingga struktur yang lebih lengkap, kami pastikan setiap baris kode disusun rapi agar mudah dikembangkan kembali di masa depan — dan tetap hemat biaya pemasangan maupun penempatan di layanan hosting terjangkau.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-lg">✅ Desain Eksklusif</span>
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-lg">✅ Tampilan Responsif</span>
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-lg">✅ Siap SEO</span>
+                        <span class="bg-primary/10 text-primary px-4 py-2 rounded-lg">✅ Harga Bersahabat</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Keahlian & Kemampuan -->
+            <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12">
+                <h2 class="text-2xl font-bold text-center mb-10">Apa yang Kami Kuasai</h2>
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-code text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Penyusunan Halaman</h3>
+                            <p class="text-gray-600">Struktur rapi, kode bersih, mudah dipahami dan diubah nanti.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-mobile text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Penyesuaian Layar</h3>
+                            <p class="text-gray-600">Tampilan tetap indah mulai dari HP, tablet, hingga layar komputer besar.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-search text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Siap Mesin Pencari</h3>
+                            <p class="text-gray-600">Penandaan lengkap dan kecepatan baik sebagai dasar peringkat yang kuat.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-cogs text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Kustomisasi Sesuai Permintaan</h3>
+                            <p class="text-gray-600">Warna, tulisan, tata letak disesuaikan persis dengan identitasmu.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-paper-plane text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Sistem Pesan Sederhana</h3>
+                            <p class="text-gray-600">Bisa dilengkapi formulir kontak atau penghubung pesan otomatis.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fa fa-shield text-primary text-2xl mt-1"></i>
+                        <div>
+                            <h3 class="font-semibold text-lg">Pemasangan & Penyesuaian</h3>
+                            <p class="text-gray-600">Bantu pasang ke hosting murah/gratis dan pengaturan awal DNS/Domain.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kaki Halaman -->
+    <footer class="bg-dark text-gray-300 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2026 Wibuzone — Pengembangan Halaman Satu Tampilan Eksklusif &amp; Siap Pencarian</p>
+        </div>
+    </footer>
+
+</body>
+</html>
